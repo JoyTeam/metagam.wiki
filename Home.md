@@ -1,1 +1,1 @@
-Welcome to the metagam wiki!
+В меню слева вы найдёте инструкцию для установки metagam
